@@ -1,0 +1,17 @@
+{
+  "name": "Anaya - Tamil English Companion",
+  "short_name": "Anaya",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#160f1d",
+  "theme_color": "#25162d",
+  "description": "A personal Tamil-English companion",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
